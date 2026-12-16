@@ -27,3 +27,4 @@ out/
 outputs/
 tmp/
 *.log
+.serena/
